@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mounjax</title>
+  <style>
+    body {
+      background-color: #2b1821;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    main, .texto2, .parte3, .parte4 {
+      opacity: 0;
+      transform: translateY(50px);
+      transition: all 0.8s ease-in-out;
+    }
+
+    .show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    main {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      padding-left: 150px;
+      padding-right: 150px;
+      box-sizing: border-box;
+      margin-top: 50px;
+    }
+
+    .texto1 {
+      max-width: 700px;
+    }
+
+    .texto1 h1 { font-size: 95px; line-height: 0.9; margin-bottom: 29px; }
+    .texto1 h1 span { white-space: nowrap; }
+    .texto1 h3 { font-size: 26px; line-height: 1.3; margin-bottom: 15px; }
+
+    .imagem1 img {
+      width: 1200px;
+      height: auto;
+      display: block;
+      filter: drop-shadow(0 0 25px rgba(0,0,0,0.5));
+      position: relative;
+      left: -120px;
+    }
+
+    button {
+      background-color: rgb(246, 162, 33);
+      color: white;
+      border: none;
+      border-radius: 38px;
+      padding: 25px 120px;
+      font-size: 20px;
+      font-weight: bold;
+      cursor: pointer;
+      text-align: center;
+      line-height: 1.2;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+      transition: transform 0.2s;
+      display: block;
+      margin: 20px 0 0 0;
+    }
+
+    button:hover { transform: scale(1.05); }
+
+    .texto2 {
+      text-align: left;
+      padding: 50px 150px;
+      background-image: url('img/medindo barriga.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start; 
+      align-items: flex-start;     
+      min-height: 100vh;           
+      box-sizing: border-box;
+    }
+
+    .texto2 h2 { font-size: 30px; margin: 10px 0; }
+    .texto2 p { font-size: 22px; margin: 5px 0; }
+    .texto2 button { padding: 10px 90px; margin-top: 20px; }
+
+    .parte3 {
+      width: 100vw;
+      height: 100vh;
+      background-image: url('img/Captura de tela 2025-10-06 190731.png');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    .parte4 {
+      display: flex;
+      align-items: center; 
+      justify-content: center;
+      padding: 100px 150px;
+      gap: 180px; 
+      box-sizing: border-box;
+    }
+
+    .parte4 img { max-width: 35%; height: auto; }
+    .parte4 div { text-align: center; }
+    .parte4 h2 { font-size: 36px; margin: 0 0 20px 0; line-height: 1.3; }
+    .parte4 button { padding: 20px 100px; margin-top: 20px; }
+
+    @media (max-width: 1400px) {
+      main { flex-direction: column; padding: 20px; }
+      .imagem1 img { width: 90%; left: 0; }
+      .texto1 h1 { font-size: 60px; }
+      .texto1 h3 { font-size: 20px; }
+      .texto2 { padding: 50px 20px; }
+      .texto2 h2 { font-size: 36px; }
+      .texto2 p { font-size: 18px; }
+      button, .texto2 button { padding: 15px 80px; font-size: 18px; }
+      .parte3 { height: 70vh; }
+      .parte4 { flex-direction: column; text-align: center; gap: 30px; }
+      .parte4 img { max-width: 60%; margin-bottom: 30px; }
+      .parte4 h2 { font-size: 28px; }
+      .parte4 button { padding: 15px 80px; }
+    }
+  </style>
+</head>
+<body>
+
+  <main>
+    <div class="texto1">
+      <h1><span>Gotinhas que</span> auxiliam a <br>queima de <br>gordura</h1>
+      <h3>Chega de evitar fotos ou se esconder <br>em roupas largas. Com o Mounjax,<br>emagreça de forma saudável e recupere a <br>alegria de viver!</h3>
+      <a href="https://ev.braip.com/checkout/pla2qwkz/chexod1e?pl=pla2qwkz&ck=chexod1e&af=afi8j6my4x&currency=BRL" target="_blank">
+        <button>É DISSO QUE <br> EU PRECISO</button>
+      </a>
+    </div>
+    <div class="imagem1">
+      <img src="img/Design sem nome.png" alt="Produto Mounjax">
+    </div>
+  </main>
+
+  <div class="texto2">
+    <h2>Veja a mudança que</h2>
+    <h2>você pode viver!</h2>
+    <p>Resultados reais de pessoas reais</p>
+    <p>que mudaram de vida após usar Mounjax</p>
+    <a href="https://ev.braip.com/checkout/pla2qwkz/chexod1e?pl=pla2qwkz&ck=chexod1e&af=afi8j6my4x&currency=BRL" target="_blank">
+      <button>COMPRAR <br>AGORA!</button>
+    </a>
+  </div>
+
+  <div class="parte3"></div>
+
+  <div class="parte4">
+    <img src="img/mostrando barriga.jpg" alt="">
+    <div>
+      <h2>Mais do que <br>perder peso, é <br>recuperar <br>confiança, saúde e <br>felicidade, de <br>forma simples, <br>prática e <br>saudável</h2>
+      <a href="https://ev.braip.com/checkout/pla2qwkz/chexod1e?pl=pla2qwkz&ck=chexod1e&af=afi8j6my4x&currency=BRL" target="_blank">
+        <button>É DISSO QUE <br> EU PRECISO!</button>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    const sections = document.querySelectorAll('main, .texto2, .parte3, .parte4');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('show');
+        } else {
+          entry.target.classList.remove('show');
+        }
+      });
+    }, { threshold: 0.3 });
+    sections.forEach(section => observer.observe(section));
+  </script>
+
+</body>
+</html>
